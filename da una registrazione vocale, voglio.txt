@@ -1,0 +1,1 @@
+da una registrazione vocale, voglio che il sito mi crei il testo comprensivo di punteggiatura, e poi deve creare delle mappe concettuali di tutto il testo, ovviamente deve essere preciso, crea un piano di lavoro e attendi la mia approvazione
